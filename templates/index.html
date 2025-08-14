@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Code Explainer</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='style.css') }}"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <nav class="navbar">
+        <!-- Logo -->
+        <div class="logo">AI Code Explainer</div>
+
+        <!-- Menu Links -->
+        <ul class="nav-links">
+          <li><a href="#">Home</a></li>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+
+        <!-- Right Buttons -->
+        <div class="nav-buttons">
+          <a href="#" class="btn-outline">Sign In</a>
+          <a href="#" class="btn-filled">Start a Trial</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- MAIN -->
+    <main>
+  <div class="container">
+    <h1>AI Code Explainer</h1>
+    <p>
+      Paste your code snippet below and get an explanation powered by Google
+      Gemini.
+    </p>
+
+    <textarea
+      id="codeInput"
+      placeholder="Paste your code here..."
+    ></textarea>
+    <button id="explainButton">Explain Code</button>
+
+    <div id="explanationResult" class="result-box">
+      <h2>Explanation:</h2>
+      <div id="loadingIndicator" style="display: none">Loading...</div>
+      <pre id="explanationText" class="explanation-box"></pre>
+    </div>
+  </div>
+</main>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="about-text">
+        <p>
+          "AI Code Explainer" Our mission is to make coding simple and easy to
+          understand for everyone. Whether you are a beginner or a professional,
+          we break down your complex code into clear, line-by-line explanations.
+          Since our journey began in 2025, our goal has been to make every
+          developer’s learning experience smooth, so you can not only write code
+          but also understand it deeply. 
+
+          We believe in: Simple explanations = Better learning Practice + Clarity = Strong coding skills Sharingknowledge is the best investment
+          <a href="#" class="about-btn">ABOUT US</a>
+        </p>
+      </div>
+
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?auto=format&fit=crop&w=800&q=80" 
+        alt="About Us" style="width: 500px; height: auto; border-radius: 8px;" />
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+  <div class="footer-container">
+    <!-- Left text -->
+    <div class="footer-text">
+      <p>
+        TALK TO <span class="highlight">AI CODE EXPLAINER</span> ABOUT YOUR CODE NEEDS
+      </p>
+    </div>
+
+    <!-- Center form -->
+    <form class="footer-form">
+      <input type="text" placeholder="Name" required />
+      <input type="email" placeholder="Email Address" required />
+      <button type="submit">Submit →</button>
+    </form>
+
+    <!-- Social icons -->
+    <div class="footer-social">
+  <a href=""><i class="fab fa-instagram"></i></a>
+  <a href="https://x.com/shalu6037247422?t=dwtK95T2GuQ7Qzju51uFLA&s=09"><i class="fab fa-twitter"></i></a>
+  <a href="https://www.linkedin.com/in/shalu-chaudhary-345100254"><i class="fab fa-linkedin-in"></i></a>
+  <a href="https://github.com/shalu16chaudhary"><i class="fab fa-github"></i></a>
+</div>
+
+  </div>
+
+  <!-- Copyright -->
+  <div class="footer-bottom">
+    <p>© 2025 AI CODE EXPLAINER. ALL RIGHTS RESERVED</p>
+    <p class="made-by">Made by Shalu</p>
+  </div>
+</footer>
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+  </body>
+</html>
